@@ -1,0 +1,28 @@
+{
+  "test_environment": "Chromium, inline test harness with localStorage and PBKDF2 adapters; no navigation to localhost in restricted environment",
+  "ui_runs_ms": [
+    133.24,
+    77.2,
+    69.08,
+    57.23,
+    68.32,
+    75.51,
+    61.02,
+    72.63,
+    44.96,
+    65.34
+  ],
+  "max_ms": 133.24,
+  "javascript_errors": [],
+  "tests": [
+    "route generation x10",
+    "manual ordering, deletion, addition",
+    "guest save/open",
+    "PDF generation",
+    "local registration and repeated login with test adapter",
+    "user-specific saved route",
+    "notification simulation",
+    "catalog search",
+    "mobile overflow check"
+  ]
+}
